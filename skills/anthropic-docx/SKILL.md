@@ -1,7 +1,7 @@
 ---
 name: anthropic-docx
 description: 创建、读取与编辑 Word 的 DOCX 与 DOTX 文件，处理目录、表格、修订与批注
-license: Proprietary. LICENSE.txt has complete terms
+license: Complete terms in LICENSE.txt
 ---
 
 # DOCX creation, editing, and analysis
